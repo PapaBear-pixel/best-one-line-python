@@ -1,1 +1,1 @@
-print((lambda s: s % s)('print((lambda s: s %% s)(%r))'))
+s='print("s=%r;exec(s)"%s)';exec(s)
